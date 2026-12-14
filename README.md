@@ -14,6 +14,7 @@ Tek ekosistem, sınırsız olasılık: oyna, keşfet ve üret.
 - [Kytrix Weather](https://mazda984.github.io/KytrixWeather/): Hava durumu uygulaması
 - [Kytrix Notepad](https://mazda984.github.io/KytrixNotepad/): Not defteri
 - [Devdex Meet](https://mazda984.github.io/Devdex-Meet/): Online görüşme uygulaması
+- [Devdex Cloud](https://mazda984.github.io/Devdex-Cloud/): Depolama aracı
 
 ## Yayınlama (GitHub Pages)
 
