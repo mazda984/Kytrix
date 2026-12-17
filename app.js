@@ -3,8 +3,8 @@ const ink = inkCanvas?.getContext('2d');
 if (inkCanvas && ink) {
   const drops = [];
   const palette = [
-    [64, 130, 255],
-    [219, 226, 240],
+    [80, 165, 255],
+    [190, 222, 255],
     [255, 177, 72]
   ];
   let width = 0;
@@ -95,9 +95,9 @@ if (inkCanvas && ink) {
     const radius = drop.radius * spread;
     const rgb = drop.rgb.join(', ');
     const gradient = ink.createRadialGradient(0, 0, radius * .04, 0, 0, radius);
-    gradient.addColorStop(0, 'rgba(' + rgb + ', ' + (.38 * opacity) + ')');
-    gradient.addColorStop(.36, 'rgba(' + rgb + ', ' + (.28 * opacity) + ')');
-    gradient.addColorStop(.76, 'rgba(' + rgb + ', ' + (.12 * opacity) + ')');
+    gradient.addColorStop(0, 'rgba(' + rgb + ', ' + (.5 * opacity) + ')');
+    gradient.addColorStop(.36, 'rgba(' + rgb + ', ' + (.38 * opacity) + ')');
+    gradient.addColorStop(.76, 'rgba(' + rgb + ', ' + (.16 * opacity) + ')');
     gradient.addColorStop(1, 'rgba(' + rgb + ', 0)');
 
     const speed = Math.hypot(drop.vx, drop.vy);
@@ -142,4 +142,22 @@ if (inkCanvas && ink) {
     requestAnimationFrame(animate);
   };
   requestAnimationFrame(animate);
+}
+
+// Uygulama arama (Türkçe karakterlere duyarsız)
+const search = document.querySelector('#search');
+const empty = document.querySelector('#empty');
+if (search) {
+  const items = [...document.querySelectorAll('.apps li')];
+  const norm = (s) => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  search.addEventListener('input', () => {
+    const query = norm(search.value.trim());
+    let shown = 0;
+    items.forEach((li) => {
+      const match = norm(li.textContent).includes(query);
+      li.hidden = !match;
+      if (match) shown++;
+    });
+    empty.hidden = shown > 0;
+  });
 }

@@ -15,6 +15,7 @@ Tek ekosistem, sınırsız olasılık: oyna, keşfet ve üret.
 - [Kytrix Notepad](https://mazda984.github.io/KytrixNotepad/): Not defteri
 - [Devdex Meet](https://mazda984.github.io/Devdex-Meet/): Online görüşme uygulaması
 - [Devdex Cloud](https://mazda984.github.io/Devdex-Cloud/): Depolama aracı
+- [Devdex PDF Editor](https://mazda984.github.io/Devdex-Pdf-Editor/): PDF düzenleme aracı
 
 ## Yayınlama (GitHub Pages)
 
